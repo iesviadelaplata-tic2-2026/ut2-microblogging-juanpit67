@@ -1,81 +1,223 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi bitácora</title>
+
+  <title>Noticias: Todo sobre GTA 6</title>
+
+  <meta name="description" content="Últimas noticias, novedades, curiosidades y contenido sobre GTA VI. Descubre todo sobre Vice City y el próximo videojuego de Rockstar Games.">
+
+  <!-- METADATOS PARA COMPARTIR -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="TU_URL_PUBLICADA">
+  <meta property="og:title" content="News: Todo sobre GTA 6">
+  <meta property="og:description" content="Últimas noticias, novedades y curiosidades sobre GTA VI.">
+  <meta property="og:image" content="TU_URL_PUBLICADA/img/portada.jpg">
+  <meta property="og:image:alt" content="Portada de la bitácora sobre GTA VI y Vice City">
+
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="css/estilos.css">
 </head>
+
 <body>
 
-  <!-- CABECERA: cambia el lema, el título y la descripción -->
+  <!-- CABECERA -->
   <header class="cabecera">
     <span class="lema">Bitácora de TIC II</span>
-    <h1>Nombre de tu bitácora</h1>
-    <p>Una frase que explique de qué va tu bitácora.</p>
+    <h1>Noticias: Todo sobre GTA 6</h1>
+    <p>Últimas noticias, novedades y curiosidades sobre GTA VI.</p>
   </header>
 
-  <!-- TIMELINE: cada post es un <article class="post">. El más reciente, arriba -->
+  <!-- BARRA PARA COMPARTIR -->
+  <aside class="compartir">
+    <p>📢 Comparte esta bitácora:</p>
+
+    <a href="https://bsky.app/intent/compose?text=News%3A%20Todo%20sobre%20GTA%206%20-%20TU_URL_CODIFICADA"
+       target="_blank" rel="noopener noreferrer">
+      Bluesky
+    </a>
+
+    <a href="https://share.joinmastodon.org/#text=News%3A%20Todo%20sobre%20GTA%206%20-%20TU_URL_CODIFICADA"
+       target="_blank" rel="noopener noreferrer">
+      Mastodon
+    </a>
+
+    <a href="https://wa.me/?text=News%3A%20Todo%20sobre%20GTA%206%20-%20TU_URL_CODIFICADA"
+       target="_blank" rel="noopener noreferrer">
+      WhatsApp
+    </a>
+  </aside>
+
+  <!-- PUBLICACIONES -->
   <main class="timeline">
 
-    <!-- POST DE FOTO -->
+    <!-- FOTO INICIAL -->
     <article class="post">
       <header class="post-cabecera">
-        <h2>Nombre visible</h2>
+        <h2>Imagen de los personajes</h2>
         <p class="meta">
-          @tu_alias · <time datetime="2026-11-26">26 nov.</time>
+          @juanpit67 · <time datetime="2026-11-26">26 nov. 2026</time>
+          <span class="tipo">Foto</span>
         </p>
       </header>
+
       <figure class="post-imagen">
-        <img src="img/ejemplo.svg" alt="Dibujo de unas montañas con el sol detrás">
-        <span class="tipo">Foto</span>
-        <figcaption>Imagen: «Ejemplo», de la plantilla de TIC II (sustitúyela por la tuya, con su autor y su licencia).</figcaption>
+        <img src="gtavi.png" alt="Ilustración inspirada en Vice City">
+        <figcaption>
+          Imagen: «Vice City», creación propia para la bitácora.
+        </figcaption>
       </figure>
-      <p>Aquí va el texto del post. Una idea por post y lo importante al principio. <a class="etiqueta" href="#">#MiEtiqueta</a></p>
-      <footer class="post-pie">
-        <p>💬 0 · 🔁 0 · ❤️ 0</p>
-      </footer>
+
+      <p>Analizamos cada detalle del mapa de Leonida.
+        <a class="etiqueta" href="#">#GTA6</a>
+      </p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
     </article>
 
-    <!-- POST DE CITA -->
+    <!-- HILO 1/3 -->
     <article class="post">
       <header class="post-cabecera">
-        <h2>Nombre visible</h2>
+        <h2>HILO GTA VI</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Texto</span></p>
+      </header>
+      <p>🧵 Hilo 1/3: Estas son tres cosas interesantes que esperamos encontrar en GTA VI. <a class="etiqueta" href="#">#GTA6</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- HILO 2/3 -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>HILO GTA VI</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Texto</span></p>
+      </header>
+      <p>2/3: El mapa de Leonida promete tener ciudades, playas, carreteras y muchos lugares por explorar. <a class="etiqueta" href="#">#Leonida</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- HILO 3/3 -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>HILO GTA VI</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Texto</span></p>
+      </header>
+      <p>3/3: También esperamos nuevos vehículos, actividades y muchas posibilidades para disfrutar del juego. <a class="etiqueta" href="#">#GTA6</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- MÚSICA -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>Cancion que incluye el juego</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Música</span></p>
+      </header>
+      <iframe style="border-radius:12px"
+        src="https://open.spotify.com/embed/track/6VDw2mGBIa4csypjOhS6JT"
+        width="100%" height="152"
+        title="Reproductor de música"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+      <p>Música para ambientar Vice City. <a class="etiqueta" href="#">#Musica</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- VÍDEO -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>Trailer</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Vídeo</span></p>
+      </header>
+      <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/QdBZY2fkU-0"
+        title="Primer tráiler de GTA VI"
+        allowfullscreen>
+      </iframe>
+      <p>Primer tráiler oficial de GTA VI. <a class="etiqueta" href="#">#Trailer</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- DIÁLOGO -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>Dialogo</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Diálogo</span></p>
+      </header>
+      <p>Jugador 1: ¿Tienes ganas de GTA VI?</p>
+      <p>Jugador 2: ¡Muchísimas! Parece que será espectacular.</p>
+      <p><a class="etiqueta" href="#">#GTA6</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- ENLACE -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>Juanpi</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Enlace</span></p>
+      </header>
+      <p>Consulta las últimas novedades oficiales de GTA VI.
+        <a href="https://www.rockstargames.com/VI">Visitar la web oficial de GTA VI</a>
+        <a class="etiqueta" href="#">#Noticias</a>
+      </p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- FOTO DE WIKIMEDIA COMMONS -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>Juanpi</h2>
+        <p class="meta">@juanpit67 · <span class="tipo">Foto</span></p>
+      </header>
+      <figure class="post-imagen">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/North_View_of_Miami_and_Miami_River_from_1st_St_20160709_1.jpg/960px-North_View_of_Miami_and_Miami_River_from_1st_St_20160709_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          alt="Paisaje urbano de Miami con edificios y costa">
+        <figcaption>
+          Título: North View of Miami and Miami River.
+          Autor: DXR.
+          Sitio: Wikimedia Commons.
+          Licencia: Creative Commons Attribution-Share Alike 4.0 International license.
+          <a href="https://commons.wikimedia.org/wiki/File:North_View_of_Miami_and_Miami_River_from_1st_St_20160709_1.jpg">Ver fotografía original</a>.
+        </figcaption>
+      </figure>
+      <p>Miami recuerda a los paisajes de Vice City. <a class="etiqueta" href="#">#ViceCity</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
+    </article>
+
+    <!-- CITA -->
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>Frase clave</h2>
         <p class="meta">
-          @tu_alias · <time datetime="2026-11-26">26 nov.</time>
+          @juanpit67 · <time datetime="2026-11-26">26 nov.</time>
           <span class="tipo">Cita</span>
         </p>
       </header>
       <blockquote>
-        <p>«Escribe aquí la frase que quieras citar».</p>
-        <footer>— Autor de la cita, <cite>obra de la que procede</cite></footer>
+        <p>«Welcome to Leonida».</p>
+        <footer>— Rockstar Games, <cite>Primer tráiler de GTA VI</cite></footer>
       </blockquote>
-      <p>Por qué te gusta esta frase. <a class="etiqueta" href="#">#MiEtiqueta</a></p>
-      <footer class="post-pie">
-        <p>💬 0 · 🔁 0 · ❤️ 0</p>
-      </footer>
+      <p>Una frase que nos introduce en el mundo del videojuego. <a class="etiqueta" href="#">#ViceCity</a></p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
     </article>
 
-    <!-- POST DE TEXTO -->
+    <!-- TEXTO -->
     <article class="post">
       <header class="post-cabecera">
-        <h2>Nombre visible</h2>
+        <h2>Texto de interes</h2>
         <p class="meta">
-          @tu_alias · <time datetime="2026-11-26">26 nov.</time>
+          @juanpit67 · <time datetime="2026-11-26">26 nov.</time>
           <span class="tipo">Texto</span>
         </p>
       </header>
-      <p>¡Bienvenidos a mi bitácora! Aquí iré publicando cosas sobre… <a class="etiqueta" href="#">#Presentación</a></p>
-      <footer class="post-pie">
-        <p>💬 0 · 🔁 0 · ❤️ 0</p>
-      </footer>
+      <p>GTA VI tiene más de 600.000 animaciones, frente a unas 55.000 de GTA V y 300.000 de Red Dead Redemption 2.</p>
+      <footer class="post-pie"><p>💬 0 · 🔁 0 · ❤️ 0</p></footer>
     </article>
 
   </main>
 
-  <footer class="pie">
-    <p>Bitácora creada por @tu_alias para TIC II · IES Vía de la Plata · Curso 2026-27</p>
-  </footer>
-
 </body>
 </html>
+

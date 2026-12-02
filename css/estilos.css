@@ -1,22 +1,10 @@
+
 /* ==========================================================================
-   ESTILOS DE LA BITÁCORA — Plantilla de la UT2 (Microblogging)
-
-   Solo usa propiedades que ya conoces de la UT1. Para personalizar tu
-   bitácora, empieza por los colores. Estos son los de la plantilla:
-
-     #1e293b  azul muy oscuro  → fondo de la cabecera y del pie
-     #478ac9  azul             → enlaces y etiquetas (#)
-     #db545a  coral            → tipo de post (Texto, Foto, Cita...)
-     #f2f5f8  gris muy claro   → fondo de la página
-     #6b7280  gris             → textos secundarios (fecha, alias, pie de foto)
-
-   Busca cada código con Ctrl+F y cámbialo por el color que quieras.
+   ESTILOS DE LA BITÁCORA — GTA 6
    ========================================================================== */
 
 
-/* ==========================================================================
-   1. BASE
-   ========================================================================== */
+/* 1. BASE */
 
 * {
   margin: 0;
@@ -27,7 +15,7 @@ body {
   font-family: "Segoe UI", Verdana, Arial, sans-serif;
   font-size: 16px;
   color: #111827;
-  background-color: #f2f5f8;
+  background-color: #ff2ab8;
 }
 
 a:link,
@@ -42,13 +30,11 @@ a:active {
 }
 
 
-/* ==========================================================================
-   2. CABECERA DE LA BITÁCORA
-   ========================================================================== */
+/* 2. CABECERA */
 
 .cabecera {
-  background-color: #1e293b;
-  color: #ffffff;
+  background-color: #ff2ab8;
+  color: #000000;
   text-align: center;
   padding: 60px 20px;
 }
@@ -57,7 +43,7 @@ a:active {
   color: #ffffff;
   background-color: rgba(255, 255, 255, 0.15);
   padding: 4px 14px;
-  font-size: 0.8rem;
+  font-size: 0.8rem;<
   font-weight: bold;
 }
 
@@ -68,27 +54,69 @@ a:active {
 }
 
 .cabecera p {
-  color: #cbd5e1;
+  color: #000000;
   font-size: 1.1rem;
 }
 
 
-/* ==========================================================================
-   3. TIMELINE (columna central con los posts)
-   ========================================================================== */
+/* 3. BARRA DE COMPARTIR */
+
+.compartir {
+  background-color: #000000;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.compartir p {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.compartir a {
+  display: inline-block;
+  color: rgb(14, 0, 0);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 22px;
+  margin: 5px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+/* Botón Bluesky */
+.compartir a:nth-of-type(1) {
+  background-color: #0085ff;
+}
+
+/* Botón Mastodon */
+.compartir a:nth-of-type(2) {
+  background-color: #ff0000;
+}
+
+/* Botón WhatsApp */
+.compartir a:nth-of-type(3) {
+  background-color: #25d366;
+}
+
+.compartir a:hover {
+  transform: scale(1.08);
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+
+/* 4. TIMELINE */
 
 .timeline {
   width: 90%;
   margin: 40px auto;
-  /* En pantallas grandes, la columna queda muy ancha. Si quieres limitarla,
-     quita el comentario de la línea siguiente (max-width es una propiedad nueva):
-  max-width: 680px; */
+  /* max-width: 680px; */
 }
 
 
-/* ==========================================================================
-   4. POST
-   ========================================================================== */
+/* 5. POST */
 
 .post {
   background-color: #ffffff;
@@ -98,24 +126,20 @@ a:active {
   margin-bottom: 30px;
 }
 
-/* Al pasar el ratón, la línea inferior se pinta del color de los enlaces */
 .post:hover {
   border-bottom-color: #478ac9;
 }
 
-/* Autor del post */
 .post-cabecera h2 {
   font-size: 1.1rem;
 }
 
-/* Alias, fecha y tipo de post */
 .meta {
   color: #6b7280;
   font-size: 0.85rem;
   margin-bottom: 16px;
 }
 
-/* Tipo de post: Texto, Foto, Cita, Enlace, Diálogo, Vídeo, Música */
 .tipo {
   background-color: #db545a;
   color: #ffffff;
@@ -125,22 +149,17 @@ a:active {
   margin-left: 6px;
 }
 
-/* Texto del post */
 .post p {
   margin-bottom: 12px;
 }
 
-/* Etiquetas (#) */
 .etiqueta {
   font-weight: bold;
 }
 
 
-/* ==========================================================================
-   5. MULTIMEDIA
-   ========================================================================== */
+/* 6. MULTIMEDIA */
 
-/* Foto con su pie (autor y licencia) */
 .post-imagen {
   position: relative;
   margin-bottom: 16px;
@@ -150,7 +169,6 @@ a:active {
   width: 100%;
 }
 
-/* Tipo de post flotando sobre la foto */
 .post-imagen .tipo {
   position: absolute;
   top: 16px;
@@ -165,7 +183,6 @@ a:active {
   margin-top: 6px;
 }
 
-/* Vídeo y música insertados */
 .post iframe,
 .post video,
 .post audio {
@@ -179,9 +196,7 @@ a:active {
 }
 
 
-/* ==========================================================================
-   6. CITA Y DIÁLOGO
-   ========================================================================== */
+/* 7. CITA Y DIÁLOGO */
 
 .post blockquote {
   border-left: 4px solid #db545a;
@@ -196,14 +211,12 @@ a:active {
   margin-bottom: 6px;
 }
 
-/* Autor de la cita */
 .post blockquote footer {
   color: #6b7280;
   font-size: 0.9rem;
   font-style: normal;
 }
 
-/* Diálogo: cada intervención en un párrafo; el nombre, en <strong> */
 .dialogo p {
   padding-left: 12px;
   border-left: 2px solid #e5e7eb;
@@ -215,9 +228,7 @@ a:active {
 }
 
 
-/* ==========================================================================
-   7. PIE DEL POST (interacciones)
-   ========================================================================== */
+/* 8. PIE DEL POST */
 
 .post-pie {
   border-top: 1px solid #e5e7eb;
@@ -232,9 +243,7 @@ a:active {
 }
 
 
-/* ==========================================================================
-   8. PIE DE LA PÁGINA
-   ========================================================================== */
+/* 9. PIE DE LA PÁGINA */
 
 .pie {
   background-color: #1e293b;
