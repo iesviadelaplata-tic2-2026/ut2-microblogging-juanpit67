@@ -119,15 +119,15 @@ a:active {
 /* 5. POST */
 
 .post {
-  background-color: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-bottom: 4px solid #e5e7eb;
+  background-color: #d3d3d3;
+  border: 3px solid #e5e7eb;
+  border-bottom: 4px solid #0011ff;
   padding: 24px;
   margin-bottom: 30px;
 }
 
 .post:hover {
-  border-bottom-color: #478ac9;
+  border-bottom-color: #001aff;
 }
 
 .post-cabecera h2 {
